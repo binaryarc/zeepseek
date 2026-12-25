@@ -52,7 +52,7 @@ pipeline {
     post {
         success {
             script {
-                def mattermostWebhook = 'https://meeting.ssafy.com/hooks/7wymxz3oztnfino8nt3sfc5dyo'
+                def mattermostWebhook = 'YOUR_MATTERMOST_WEBHOOK_URL'
                 def payload = """{
                     "text": "# :world_map: Jenkins Job < '${env.JOB_NAME}' > 빌드 성공!"
                 }"""
@@ -61,7 +61,7 @@ pipeline {
         }
         failure {
             script {
-                def mattermostWebhook = 'https://meeting.ssafy.com/hooks/7wymxz3oztnfino8nt3sfc5dyo'
+                def mattermostWebhook = 'YOUR_MATTERMOST_WEBHOOK_URL'
                 def payload = """{
                     "text": "# :warning: :world_map: Jenkins Job < '${env.JOB_NAME}' >에서 빌드 에러 발생! 확인이 필요합니다."
                 }"""
