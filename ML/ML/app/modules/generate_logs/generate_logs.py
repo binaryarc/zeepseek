@@ -11,7 +11,7 @@ router = APIRouter(prefix="/activity-logs")
 # ES 접속 정보
 ES_URL = "http://elasticsearch:9200"
 ES_USER = "fastapi_user"
-ES_PASS = "e203@Password!"
+ES_PASS = "YOUR_ES_PASSWORD"
 
 # DB에서 실제 매물 데이터를 조회하여 사용할 리스트를 생성하는 함수 (# 수정됨)
 def get_property_list():
