@@ -11,7 +11,7 @@ mysql_host = os.getenv("MYSQL_HOST", "j12e203.p.ssafy.io")
 # 연결 문자열 생성 (MYSQL_HOST를 사용)
 MYSQL_DATABASE_URL = os.getenv(
     "MYSQL_DATABASE_URL",
-    f"mysql+pymysql://ssafy:ssafyssafy@{mysql_host}:3306/zeepseek"
+    f"mysql+pymysql://ssafy:YOUR_DB_PASSWORD@{mysql_host}:3306/zeepseek"
 )
 
 # 엔진 생성 및 세션 설정
