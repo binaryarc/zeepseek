@@ -4,8 +4,8 @@ import sys
 import requests
 from pprint import pprint
 import urllib.request
-client_id = "XHf7pHqSqya5MPGaw5ZT"
-client_secret = "ERVD6DtFi5"
+client_id = "YOUR_NAVER_CLIENT_ID"
+client_secret = "YOUR_NAVER_CLIENT_SECRET"
 
 responses = []        # 각 호출의 결과를 저장할 리스트
 
